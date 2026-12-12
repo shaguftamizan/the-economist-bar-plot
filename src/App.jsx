@@ -30,7 +30,7 @@ const LABEL_PAD = 8;
 /* ---------------------------- D3 scales ---------------------------- */
 
 // Header line: 2 of 3 equal parts of the full width
-const headerScale = d3.scaleLinear().domain([0, 3]).range([0, WIDTH]);
+const headerScale = d3.scaleLinear().domain([0, 2.5]).range([0, WIDTH]);
 
 // Count -> horizontal position. Domain ends at 55, just above the max count (54)
 const x = d3
