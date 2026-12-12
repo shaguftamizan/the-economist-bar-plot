@@ -7,6 +7,6 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: 'the-economis-bar-plot',
+  base: '/the-economist-bar-plot/',
   plugins: [react()],
 })
